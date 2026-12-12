@@ -1,0 +1,350 @@
+[
+  {
+    "_id": {
+      "$oid": "757262616e736f6c00000001"
+    },
+    "name": "PEAK - Trắng xanh chanh",
+    "slug": "urban-sole-trang-xanh-chanh",
+    "price": 690000,
+    "description": "Dữ liệu demo. Nhận diện mẫu PEAK từ ảnh source; cần đối chiếu mã hàng trước khi kinh doanh. Giá dùng để thử nghiệm.",
+    "type": 1,
+    "img": [
+      "fileImg-1726305576469.png",
+      "fileImg-1726305576473.png",
+      "fileImg-1726305576478.png",
+      "fileImg-1726305576480.png"
+    ],
+    "brand": "PEAK"
+  },
+  {
+    "_id": {
+      "$oid": "757262616e736f6c00000002"
+    },
+    "name": "PEAK - Đen tím",
+    "slug": "urban-sole-den-tim",
+    "price": 690000,
+    "description": "Dữ liệu demo. Nhận diện mẫu PEAK từ ảnh source; cần đối chiếu mã hàng trước khi kinh doanh. Giá dùng để thử nghiệm.",
+    "type": 1,
+    "img": [
+      "fileImg-1726305673488.png",
+      "fileImg-1726305673490.png",
+      "fileImg-1726305673494.png",
+      "fileImg-1726305673498.png"
+    ],
+    "brand": "PEAK"
+  },
+  {
+    "_id": {
+      "$oid": "757262616e736f6c00000003"
+    },
+    "name": "PEAK - Đen đỏ đế trắng",
+    "slug": "urban-sole-den-do-de-trang",
+    "price": 590000,
+    "description": "Dữ liệu demo. Nhận diện mẫu PEAK từ ảnh source; cần đối chiếu mã hàng trước khi kinh doanh. Giá dùng để thử nghiệm.",
+    "type": 1,
+    "img": [
+      "fileImg-1726305773602.png",
+      "fileImg-1726305773606.png",
+      "fileImg-1726305773612.png",
+      "fileImg-1726305773615.png"
+    ],
+    "brand": "PEAK"
+  },
+  {
+    "_id": {
+      "$oid": "757262616e736f6c00000004"
+    },
+    "name": "PEAK - Xanh trắng",
+    "slug": "urban-sole-xanh-trang",
+    "price": 890000,
+    "description": "Dữ liệu demo. Nhận diện mẫu PEAK từ ảnh source; cần đối chiếu mã hàng trước khi kinh doanh. Giá dùng để thử nghiệm.",
+    "type": 3,
+    "img": [
+      "fileImg-1726305873284.png",
+      "fileImg-1726305873287.png",
+      "fileImg-1726305873289.png",
+      "fileImg-1726305873290.png",
+      "fileImg-1726306201763.png",
+      "fileImg-1726306201765.png",
+      "fileImg-1726306201767.png",
+      "fileImg-1726306201769.png"
+    ],
+    "brand": "PEAK"
+  },
+  {
+    "_id": {
+      "$oid": "757262616e736f6c00000005"
+    },
+    "name": "PEAK - Xám cam",
+    "slug": "urban-sole-xam-cam",
+    "price": 890000,
+    "description": "Dữ liệu demo. Nhận diện mẫu PEAK từ ảnh source; cần đối chiếu mã hàng trước khi kinh doanh. Giá dùng để thử nghiệm.",
+    "type": 3,
+    "img": [
+      "fileImg-1726305947721.png",
+      "fileImg-1726305947724.png",
+      "fileImg-1726305947727.png",
+      "fileImg-1726305947729.png",
+      "fileImg-1726306302521.png",
+      "fileImg-1726306302525.png",
+      "fileImg-1726306302530.png",
+      "fileImg-1726306302534.png"
+    ],
+    "brand": "PEAK"
+  },
+  {
+    "_id": {
+      "$oid": "757262616e736f6c00000006"
+    },
+    "name": "PEAK - Hồng xanh",
+    "slug": "urban-sole-hong-xanh",
+    "price": 890000,
+    "description": "Dữ liệu demo. Nhận diện mẫu PEAK từ ảnh source; cần đối chiếu mã hàng trước khi kinh doanh. Giá dùng để thử nghiệm.",
+    "type": 3,
+    "img": [
+      "fileImg-1726306116499.png",
+      "fileImg-1726306116501.png",
+      "fileImg-1726306116503.png",
+      "fileImg-1726306116505.png"
+    ],
+    "brand": "PEAK"
+  },
+  {
+    "_id": {
+      "$oid": "757262616e736f6c00000007"
+    },
+    "name": "PEAK - Đen trắng đỏ",
+    "slug": "urban-sole-den-trang-do",
+    "price": 890000,
+    "description": "Dữ liệu demo. Nhận diện mẫu PEAK từ ảnh source; cần đối chiếu mã hàng trước khi kinh doanh. Giá dùng để thử nghiệm.",
+    "type": 3,
+    "img": [
+      "fileImg-1726306400739.png",
+      "fileImg-1726306400741.png",
+      "fileImg-1726306400742.png",
+      "fileImg-1726306400745.png"
+    ],
+    "brand": "PEAK"
+  },
+  {
+    "brand": "adidas",
+    "name": "adidas Samba OG White",
+    "sku": "B75806",
+    "sourceUrl": "https://www.adidas.com/us/samba-og-shoes/B75806.html",
+    "imageSource": "https://assets.adidas.com/images/w_500,f_auto,q_auto/3bbecbdf584e40398446a8bf0117cf62_9366/Samba_OG_Shoes_White_B75806_01_00_standard.jpg",
+    "type": 4,
+    "price": 2490000,
+    "img": [
+      "urban-b75806.jpg"
+    ],
+    "_id": {
+      "$oid": "757262616e736f6c00000064"
+    },
+    "slug": "adidas-b75806",
+    "description": "adidas Samba OG White. Mã mẫu: B75806. Giá minh họa cho đồ án Urban Sole, không phải báo giá của hãng."
+  },
+  {
+    "brand": "adidas",
+    "name": "adidas Samba OG Black",
+    "sku": "B75807",
+    "sourceUrl": "https://www.adidas.com/us/samba-og-shoes/B75807.html",
+    "imageSource": "https://assets.adidas.com/images/w_500,f_auto,q_auto/4c70105150234ac4b948a8bf01187e0c_9366/Samba_OG_Shoes_Black_B75807_01_standard.jpg",
+    "type": 4,
+    "price": 2490000,
+    "img": [
+      "urban-b75807.jpg"
+    ],
+    "_id": {
+      "$oid": "757262616e736f6c00000065"
+    },
+    "slug": "adidas-b75807",
+    "description": "adidas Samba OG Black. Mã mẫu: B75807. Giá minh họa cho đồ án Urban Sole, không phải báo giá của hãng."
+  },
+  {
+    "brand": "adidas",
+    "name": "adidas Gazelle Black",
+    "sku": "BB5476",
+    "sourceUrl": "https://www.adidas.com/us/gazelle-shoes/BB5476.html",
+    "imageSource": "https://assets.adidas.com/images/w_500,f_auto,q_auto/61f87dec481e4512823ea7fb0080ba1a_9366/Gazelle_Shoes_Black_BB5476_01_standard.jpg",
+    "type": 4,
+    "price": 2490000,
+    "img": [
+      "urban-bb5476.jpg"
+    ],
+    "_id": {
+      "$oid": "757262616e736f6c00000066"
+    },
+    "slug": "adidas-bb5476",
+    "description": "adidas Gazelle Black. Mã mẫu: BB5476. Giá minh họa cho đồ án Urban Sole, không phải báo giá của hãng."
+  },
+  {
+    "brand": "adidas",
+    "name": "adidas Stan Smith White Green",
+    "sku": "M20324",
+    "sourceUrl": "https://www.adidas.com/us/stan-smith-shoes/M20324.html",
+    "imageSource": "https://assets.adidas.com/images/w_500,f_auto,q_auto/69721f2e7c934d909168a80e00818569_9366/Stan_Smith_Shoes_White_M20324_01_standard.jpg",
+    "type": 4,
+    "price": 2490000,
+    "img": [
+      "urban-m20324.jpg"
+    ],
+    "_id": {
+      "$oid": "757262616e736f6c00000067"
+    },
+    "slug": "adidas-m20324",
+    "description": "adidas Stan Smith White Green. Mã mẫu: M20324. Giá minh họa cho đồ án Urban Sole, không phải báo giá của hãng."
+  },
+  {
+    "brand": "adidas",
+    "name": "adidas Handball Spezial Navy",
+    "sku": "BD7633",
+    "sourceUrl": "https://www.adidas.com/us/handball-spezial-shoes/BD7633.html",
+    "imageSource": "https://assets.adidas.com/images/w_500,f_auto,q_auto/82d433384c7c435f9a2fa96d0101d323_9366/Handball_Spezial_Shoes_Blue_BD7633_01_00_standard.jpg",
+    "type": 4,
+    "price": 2490000,
+    "img": [
+      "urban-bd7633.jpg"
+    ],
+    "_id": {
+      "$oid": "757262616e736f6c00000068"
+    },
+    "slug": "adidas-bd7633",
+    "description": "adidas Handball Spezial Navy. Mã mẫu: BD7633. Giá minh họa cho đồ án Urban Sole, không phải báo giá của hãng."
+  },
+  {
+    "brand": "adidas",
+    "name": "adidas Gazelle Navy",
+    "sku": "BB5478",
+    "sourceUrl": "https://www.adidas.com/us/gazelle-shoes/BB5478.html",
+    "imageSource": "https://assets.adidas.com/images/w_500,f_auto,q_auto/698e41ae0196408eb16aa7fb008046ad_9366/Gazelle_Shoes_Blue_BB5478_01_standard.jpg",
+    "type": 4,
+    "price": 2490000,
+    "img": [
+      "urban-bb5478.jpg"
+    ],
+    "_id": {
+      "$oid": "757262616e736f6c00000069"
+    },
+    "slug": "adidas-bb5478",
+    "description": "adidas Gazelle Navy. Mã mẫu: BB5478. Giá minh họa cho đồ án Urban Sole, không phải báo giá của hãng."
+  },
+  {
+    "brand": "Nike",
+    "name": "Nike Air Force 1 '07 Light Bone",
+    "sku": "FJ4146-007",
+    "sourceUrl": "https://www.nike.com/vn/t/air-force-1-07-mens-shoes-0XGfD7/FJ4146-007",
+    "imageSource": "https://static.nike.com/a/images/t_PDP_144_v1/f_auto%2Cq_auto%3Aeco%2Cu_9ddf04c7-2a9a-4d76-add1-d15af8f0263d%2Cc_scale%2Cfl_relative%2Cw_1.0%2Ch_1.0%2Cfl_layer_apply/c84a9286-76ca-4529-aac6-170b400058a1/AIR%2BFORCE%2B1%2B%2707.png",
+    "type": 1,
+    "price": 3290000,
+    "img": [
+      "urban-fj4146-007.jpg"
+    ],
+    "_id": {
+      "$oid": "757262616e736f6c0000006a"
+    },
+    "slug": "nike-fj4146-007",
+    "description": "Nike Air Force 1 '07 Light Bone. Mã mẫu: FJ4146-007. Giá minh họa cho đồ án Urban Sole, không phải báo giá của hãng."
+  },
+  {
+    "brand": "Converse",
+    "name": "Converse Chuck Taylor All Star High Top Black",
+    "sku": "M9160",
+    "sourceUrl": "https://www.nike.com/t/converse-chuck-taylor-all-star-seasonal-high-top-unisex-shoe-xX439O/M9160-000",
+    "imageSource": "https://static.nike.com/a/images/t_PDP_144_v1/f_auto%2Cq_auto%3Aeco%2Cu_9ddf04c7-2a9a-4d76-add1-d15af8f0263d%2Cc_scale%2Cfl_relative%2Cw_1.0%2Ch_1.0%2Cfl_layer_apply/d82dc1keg33jjklyiw8l/ALL%2BSTAR%2BHI%2BBLACK.png",
+    "type": 4,
+    "price": 1590000,
+    "img": [
+      "urban-m9160.jpg"
+    ],
+    "_id": {
+      "$oid": "757262616e736f6c0000006b"
+    },
+    "slug": "converse-m9160",
+    "description": "Converse Chuck Taylor All Star High Top Black. Mã mẫu: M9160. Giá minh họa cho đồ án Urban Sole, không phải báo giá của hãng."
+  },
+  {
+    "brand": "New Balance",
+    "name": "New Balance 574 Core Grey",
+    "sku": "ML574EVG",
+    "sourceUrl": "https://www.newbalance.com/pd/574-core/ML574V3-40377.html",
+    "imageSource": "https://nb.scene7.com/is/image/NB/ml574evg_nb_02_i?$pdpflexf2$=&hei=600&wid=600",
+    "type": 4,
+    "price": 2490000,
+    "img": [
+      "urban-ml574evg.jpg"
+    ],
+    "_id": {
+      "$oid": "757262616e736f6c0000006c"
+    },
+    "slug": "new-balance-ml574evg",
+    "description": "New Balance 574 Core Grey. Mã mẫu: ML574EVG. Giá minh họa cho đồ án Urban Sole, không phải báo giá của hãng."
+  },
+  {
+    "brand": "New Balance",
+    "name": "New Balance 530 Turtledove",
+    "sku": "MR530ASM",
+    "sourceUrl": "https://www.newbalance.com/pd/530/MR530-32265-PMG-NA.html",
+    "imageSource": "https://nb.scene7.com/is/image/NB/mr530asm_nb_02_i?$pdpflexf2$=&hei=600&wid=600",
+    "type": 4,
+    "price": 2490000,
+    "img": [
+      "urban-mr530asm.jpg"
+    ],
+    "_id": {
+      "$oid": "757262616e736f6c0000006d"
+    },
+    "slug": "new-balance-mr530asm",
+    "description": "New Balance 530 Turtledove. Mã mẫu: MR530ASM. Giá minh họa cho đồ án Urban Sole, không phải báo giá của hãng."
+  },
+  {
+    "brand": "Puma",
+    "name": "Puma Palermo Supertifo Grey",
+    "sku": "401123-01",
+    "sourceUrl": "https://ca.puma.com/ca/en/pd/palermo-supertifo-suede-mens-sneakers/401123",
+    "imageSource": "https://images.puma.com/image/upload/f_auto%2Cq_auto%2Cb_rgb%3Afafafa%2Cw_600%2Ch_600/global/401123/01/sv01/fnd/PNA/fmt/png/Palermo-Supertifo-Suede-Men%27s-Sneakers",
+    "type": 1,
+    "price": 2190000,
+    "img": [
+      "urban-401123-01.jpg"
+    ],
+    "_id": {
+      "$oid": "757262616e736f6c0000006e"
+    },
+    "slug": "puma-401123-01",
+    "description": "Puma Palermo Supertifo Grey. Mã mẫu: 401123-01. Giá minh họa cho đồ án Urban Sole, không phải báo giá của hãng."
+  },
+  {
+    "brand": "Puma",
+    "name": "Puma Palermo Archive Green",
+    "sku": "396463-63",
+    "sourceUrl": "https://br.puma.com/pd/tenis-palermo/396463.html",
+    "imageSource": "https://images.puma.net/images/396463/63/sv01/fnd/BRA/w/600/h/600/",
+    "type": 4,
+    "price": 2190000,
+    "img": [
+      "urban-396463-63.jpg"
+    ],
+    "_id": {
+      "$oid": "757262616e736f6c0000006f"
+    },
+    "slug": "puma-396463-63",
+    "description": "Puma Palermo Archive Green. Mã mẫu: 396463-63. Giá minh họa cho đồ án Urban Sole, không phải báo giá của hãng."
+  },
+  {
+    "brand": "Puma",
+    "name": "Puma Palermo Green Orange",
+    "sku": "396463-05",
+    "sourceUrl": "https://uk.puma.com/uk/en/pd/palermo-sneakers-unisex/396463",
+    "imageSource": "https://images.puma.com/image/upload/f_auto%2Cq_auto%2Cb_rgb%3Afafafa%2Cw_600%2Ch_600/global/396463/05/sv01/fnd/EEA/fmt/png/Palermo-Sneakers-Unisex",
+    "type": 4,
+    "price": 2190000,
+    "img": [
+      "urban-396463-05.jpg"
+    ],
+    "_id": {
+      "$oid": "757262616e736f6c00000070"
+    },
+    "slug": "puma-396463-05",
+    "description": "Puma Palermo Green Orange. Mã mẫu: 396463-05. Giá minh họa cho đồ án Urban Sole, không phải báo giá của hãng."
+  }
+]

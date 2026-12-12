@@ -1,0 +1,3 @@
+import {Link} from 'react-router-dom';
+import styles from '../Styles/CardBody.module.scss';
+export default function CardBody({item}){const href=`/product/${item._id}/${item.slug}`;return <article className={styles.wrapper}><Link to={href} className={styles.imageLink} aria-label={`Xem ${item.name}`}><img src={`${process.env.REACT_APP_IMG}/${item.img?.[0]}`} alt={item.name} loading="lazy" width="600" height="600"/><span className={styles.arrow} aria-hidden="true">↗</span></Link><div className={styles.info}><div className={styles.meta}><span>{item.brand||'URBAN SOLE'}</span><span>{({1:'Nam',2:'Nữ',3:'Trẻ em',4:'Unisex'})[item.type]}</span></div><Link to={href}><h3>{item.name}</h3></Link><p>{Number(item.price).toLocaleString('vi-VN')} ₫</p></div></article>}

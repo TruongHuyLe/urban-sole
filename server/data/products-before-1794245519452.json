@@ -1,0 +1,108 @@
+[
+  {
+    "_id": "757262616e736f6c00000001",
+    "name": "Urban Sole - Trắng xanh chanh",
+    "slug": "urban-sole-trang-xanh-chanh",
+    "price": 690000,
+    "description": "Sản phẩm demo cho đồ án Urban Sole. Tên và giá do dự án đặt để thử nghiệm, không phải thông tin thương mại gốc. Ảnh lấy từ source ban đầu; phân loại Giày Nam là tạm thời. Chưa xác minh thương hiệu, chất liệu hoặc size.",
+    "type": 1,
+    "img": [
+      "fileImg-1726305576469.png",
+      "fileImg-1726305576473.png",
+      "fileImg-1726305576478.png",
+      "fileImg-1726305576480.png"
+    ]
+  },
+  {
+    "_id": "757262616e736f6c00000002",
+    "name": "Urban Sole - Đen tím",
+    "slug": "urban-sole-den-tim",
+    "price": 690000,
+    "description": "Sản phẩm demo cho đồ án Urban Sole. Tên và giá do dự án đặt để thử nghiệm, không phải thông tin thương mại gốc. Ảnh lấy từ source ban đầu; phân loại Giày Nam là tạm thời. Chưa xác minh thương hiệu, chất liệu hoặc size.",
+    "type": 1,
+    "img": [
+      "fileImg-1726305673488.png",
+      "fileImg-1726305673490.png",
+      "fileImg-1726305673494.png",
+      "fileImg-1726305673498.png"
+    ]
+  },
+  {
+    "_id": "757262616e736f6c00000003",
+    "name": "Urban Sole - Đen đỏ đế trắng",
+    "slug": "urban-sole-den-do-de-trang",
+    "price": 590000,
+    "description": "Sản phẩm demo cho đồ án Urban Sole. Tên và giá do dự án đặt để thử nghiệm, không phải thông tin thương mại gốc. Ảnh lấy từ source ban đầu; phân loại Giày Nam là tạm thời. Chưa xác minh thương hiệu, chất liệu hoặc size.",
+    "type": 1,
+    "img": [
+      "fileImg-1726305773602.png",
+      "fileImg-1726305773606.png",
+      "fileImg-1726305773612.png",
+      "fileImg-1726305773615.png"
+    ]
+  },
+  {
+    "_id": "757262616e736f6c00000004",
+    "name": "Urban Sole - Xanh trắng",
+    "slug": "urban-sole-xanh-trang",
+    "price": 890000,
+    "description": "Sản phẩm demo cho đồ án Urban Sole. Tên và giá do dự án đặt để thử nghiệm, không phải thông tin thương mại gốc. Ảnh lấy từ source ban đầu; phân loại Giày Nam là tạm thời. Chưa xác minh thương hiệu, chất liệu hoặc size.",
+    "type": 1,
+    "img": [
+      "fileImg-1726305873284.png",
+      "fileImg-1726305873287.png",
+      "fileImg-1726305873289.png",
+      "fileImg-1726305873290.png",
+      "fileImg-1726306201763.png",
+      "fileImg-1726306201765.png",
+      "fileImg-1726306201767.png",
+      "fileImg-1726306201769.png"
+    ]
+  },
+  {
+    "_id": "757262616e736f6c00000005",
+    "name": "Urban Sole - Xám cam",
+    "slug": "urban-sole-xam-cam",
+    "price": 890000,
+    "description": "Sản phẩm demo cho đồ án Urban Sole. Tên và giá do dự án đặt để thử nghiệm, không phải thông tin thương mại gốc. Ảnh lấy từ source ban đầu; phân loại Giày Nam là tạm thời. Chưa xác minh thương hiệu, chất liệu hoặc size.",
+    "type": 1,
+    "img": [
+      "fileImg-1726305947721.png",
+      "fileImg-1726305947724.png",
+      "fileImg-1726305947727.png",
+      "fileImg-1726305947729.png",
+      "fileImg-1726306302521.png",
+      "fileImg-1726306302525.png",
+      "fileImg-1726306302530.png",
+      "fileImg-1726306302534.png"
+    ]
+  },
+  {
+    "_id": "757262616e736f6c00000006",
+    "name": "Urban Sole - Hồng xanh",
+    "slug": "urban-sole-hong-xanh",
+    "price": 890000,
+    "description": "Sản phẩm demo cho đồ án Urban Sole. Tên và giá do dự án đặt để thử nghiệm, không phải thông tin thương mại gốc. Ảnh lấy từ source ban đầu; phân loại Giày Nam là tạm thời. Chưa xác minh thương hiệu, chất liệu hoặc size.",
+    "type": 1,
+    "img": [
+      "fileImg-1726306116499.png",
+      "fileImg-1726306116501.png",
+      "fileImg-1726306116503.png",
+      "fileImg-1726306116505.png"
+    ]
+  },
+  {
+    "_id": "757262616e736f6c00000007",
+    "name": "Urban Sole - Đen trắng đỏ",
+    "slug": "urban-sole-den-trang-do",
+    "price": 890000,
+    "description": "Sản phẩm demo cho đồ án Urban Sole. Tên và giá do dự án đặt để thử nghiệm, không phải thông tin thương mại gốc. Ảnh lấy từ source ban đầu; phân loại Giày Nam là tạm thời. Chưa xác minh thương hiệu, chất liệu hoặc size.",
+    "type": 1,
+    "img": [
+      "fileImg-1726306400739.png",
+      "fileImg-1726306400741.png",
+      "fileImg-1726306400742.png",
+      "fileImg-1726306400745.png"
+    ]
+  }
+]

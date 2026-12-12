@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+* {
+    font-family: 'Nunito Sans', sans-serif;
+    font-style: normal;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    /* background: #000; */
+}
+
+.App {
+    width: 100%;
+}
+
+@media only screen and (max-width: 600px) {
+    body {
+        width: 100%;
+        margin: 0px auto;
+    }
+}
+
+:root{--urban-ink:#18201c;--urban-muted:#596357;--urban-accent:#d3f76a;--urban-line:#dce1d7;--urban-paper:#f7f8f4}body{color:var(--urban-ink);background:#fff}button,input,select,textarea{font:inherit}button,a,input,select{touch-action:manipulation}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #438039;outline-offset:4px}img{max-width:100%}button{cursor:pointer}html{scroll-padding-top:130px}h1,h2,h3{overflow-wrap:anywhere}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
